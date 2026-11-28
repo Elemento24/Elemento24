@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>A strong, positive self-image is the best possible preparation for success.</b>
-> <p><i>Joyce Brothers</i></p>
+> <b>I had a lot of anger because I wasn't happy with the way I had been raised.</b>
+> <p><i>Patrick Swayze</i></p>
 
 <br>
