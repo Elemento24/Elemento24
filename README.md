@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>Whether it's the best of times or the worst of times, it's the only time we've got.</b>
-> <p><i>Art Buchwald</i></p>
+> <b>I think I meant that, given the circumstances of my childhood, I had the illusion that it's easier to be alone. To have your relationships be casual and also to pose as a solitary person, because it was more romantic. You know, I was raised on the idea of the ramblin' man and the loner.</b>
+> <p><i>Steve Martin</i></p>
 
 <br>
