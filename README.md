@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>I swim like a fish and I have an amazing kick.</b>
-> <p><i>Gordon Ramsay</i></p>
+> <b>Eloquence, n. The art of orally persuading fools that white is the color that it appears to be. It includes the gift of making any color appear white.</b>
+> <p><i>Ambrose Bierce</i></p>
 
 <br>
