@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>Eloquence, n. The art of orally persuading fools that white is the color that it appears to be. It includes the gift of making any color appear white.</b>
-> <p><i>Ambrose Bierce</i></p>
+> <b>Money is not the motivating force. It's nice to have money, but I don't live high. What I enjoy is running the business.</b>
+> <p><i>Rupert Murdoch</i></p>
 
 <br>
