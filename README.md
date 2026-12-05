@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>I used to work for a management consulting company, so I dressed differently - business casual, probably a lot of things from Banana Republic. My wardrobe now is definitely more expensive, but I always dress for the occasion.</b>
-> <p><i>John Legend</i></p>
+> <b>It's sad when girls think they don't have anything going on except being pretty.</b>
+> <p><i>Keri Russell</i></p>
 
 <br>
