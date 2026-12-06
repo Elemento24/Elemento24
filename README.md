@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>For an adult, eating alone at McDonald's is admitting a kind of defeat.</b>
-> <p><i>Jonathan Carroll</i></p>
+> <b>For my birthday I got a humidifier and a de-humidifier... I put them in the same room and let them fight it out.</b>
+> <p><i>Steven Wright</i></p>
 
 <br>
