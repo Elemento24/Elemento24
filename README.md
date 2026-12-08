@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>This is the precept by which I have lived: Prepare for the worst expect the best and take what comes.</b>
-> <p><i>Hannah Arendt</i></p>
+> <b>Editing yourself is like an irksome coin toss. You've got to strip yourself of super ego and operate from the id. Maybe I've got my Freud mixed up. It's just hard to trade a beauty shot for the performance with truth and a brightly lit zit.</b>
+> <p><i>Vera Farmiga</i></p>
 
 <br>
