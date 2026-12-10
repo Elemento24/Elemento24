@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>We now have an opportunity, though, to do something we didn't do in the industrial age, and that is to get a leg up on this, to bring the public in quickly, to have an informed debate.</b>
-> <p><i>Jeremy Rifkin</i></p>
+> <b>It's a never ending battle of making your cars better and also trying to be better yourself.</b>
+> <p><i>Dale Earnhardt</i></p>
 
 <br>
