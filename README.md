@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>Become a student of change. It is the only thing that will remain constant.</b>
-> <p><i>Anthony J. D'Angelo</i></p>
+> <b>We can do better in higher education. And it is more than just technology. It's also an attitude on the part of faculty. We need to think through how we can produce a better quality product at less cost.</b>
+> <p><i>Roy Romer</i></p>
 
 <br>
