@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>Ugliness is in a way superior to beauty because it lasts.</b>
-> <p><i>Serge Gainsbourg</i></p>
+> <b>Money is something that can be measured art is not. It's all subjective.</b>
+> <p><i>Jerry Saltz</i></p>
 
 <br>
