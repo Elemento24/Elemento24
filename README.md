@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>The light of lights looks always on the motive, not the deed, the shadow of shadows on the deed alone.</b>
-> <p><i>William Butler Yeats</i></p>
+> <b>I'm not out here to win a beauty contest.</b>
+> <p><i>Kirk Gibson</i></p>
 
 <br>
