@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>I'm happy to report that 'The New Press' is still in business to this day. But not thanks to me. I was a really bad publishing intern.</b>
-> <p><i>Lev Grossman</i></p>
+> <b>The light of lights looks always on the motive, not the deed, the shadow of shadows on the deed alone.</b>
+> <p><i>William Butler Yeats</i></p>
 
 <br>
