@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>I've reached a point in my life where it's the little things that matter... I was always a rebel and probably could have got much farther had I changed my attitude. But when you think about it, I got pretty far without changing attitudes. I'm happier with that.</b>
-> <p><i>Veronica Lake</i></p>
+> <b>I'm happy to report that 'The New Press' is still in business to this day. But not thanks to me. I was a really bad publishing intern.</b>
+> <p><i>Lev Grossman</i></p>
 
 <br>
