@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>You can find out anything you want about a car now, and especially every bit of information about the price, without relying on the dealers.</b>
-> <p><i>Susan Orlean</i></p>
+> <b>I realize that protest paintings are not exactly in vogue, but I've done many.</b>
+> <p><i>Robert Indiana</i></p>
 
 <br>
