@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>I'm not out here to win a beauty contest.</b>
-> <p><i>Kirk Gibson</i></p>
+> <b>You can find out anything you want about a car now, and especially every bit of information about the price, without relying on the dealers.</b>
+> <p><i>Susan Orlean</i></p>
 
 <br>
