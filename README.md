@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>True change takes place in the imagination.</b>
-> <p><i>Thomas Moore</i></p>
+> <b>Love implies anger. The man who is angered by nothing cares about nothing.</b>
+> <p><i>Edward Abbey</i></p>
 
 <br>
