@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>There is no age, height, or weight requirement to skate. It is good exercise no matter what your age is. If you want to be competitive, most start young. But, I practice with many adult competitors.</b>
-> <p><i>Nancy Kerrigan</i></p>
+> <b>All lasting business is built on friendship.</b>
+> <p><i>Alfred A. Montapert</i></p>
 
 <br>
