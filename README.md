@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>All lasting business is built on friendship.</b>
-> <p><i>Alfred A. Montapert</i></p>
+> <b>Homer has taught all other poets the art of telling lies skillfully.</b>
+> <p><i>Aristotle</i></p>
 
 <br>
