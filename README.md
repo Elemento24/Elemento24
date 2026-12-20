@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>I wanted to be a forest ranger or a coal man. At a very early age, I knew I didn't want to do what my dad did, which was work in an office.</b>
-> <p><i>Harrison Ford</i></p>
+> <b>My quick beauty tip is always have a tinted gloss of some kind to give you some color even if you have no makeup on.</b>
+> <p><i>Rachel Bilson</i></p>
 
 <br>
