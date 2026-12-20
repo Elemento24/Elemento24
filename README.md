@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>Homer has taught all other poets the art of telling lies skillfully.</b>
-> <p><i>Aristotle</i></p>
+> <b>People never cease to amaze me.</b>
+> <p><i>Tina Yothers</i></p>
 
 <br>
