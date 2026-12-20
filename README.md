@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>People never cease to amaze me.</b>
-> <p><i>Tina Yothers</i></p>
+> <b>The TV business is like the produce section of the market. Today everything is fresh and glistening and firm. And tomorrow, when they find a bruise on you, they toss you out.</b>
+> <p><i>Bryan Cranston</i></p>
 
 <br>
