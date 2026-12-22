@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>At the age of 20 I bought a used Fiat 127. This was the only one I could afford!</b>
-> <p><i>Carlos Ghosn</i></p>
+> <b>I was very happy sitting alone at a dining room table, writing a script.</b>
+> <p><i>Conrad Hall</i></p>
 
 <br>
