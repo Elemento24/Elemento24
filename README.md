@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>I was very happy sitting alone at a dining room table, writing a script.</b>
-> <p><i>Conrad Hall</i></p>
+> <b>The ultimate end of all revolutionary social change is to establish the sanctity of human life, the dignity of man, the right of every human being to liberty and well-being.</b>
+> <p><i>Emma Goldman</i></p>
 
 <br>
