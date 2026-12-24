@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>The lonely become either thoughtful or empty.</b>
-> <p><i>Mason Cooley</i></p>
+> <b>It is not strange... to mistake change for progress.</b>
+> <p><i>Millard Fillmore</i></p>
 
 <br>
