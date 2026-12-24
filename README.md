@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>To love our neighbor as ourselves is such a truth for regulating human society, that by that alone one might determine all the cases in social morality.</b>
-> <p><i>John Locke</i></p>
+> <b>I think of art as the highest level of creativity. To me, it is one of the greatest sources of enjoyment.</b>
+> <p><i>David Rockefeller</i></p>
 
 <br>
