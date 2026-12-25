@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>We're living in an era of unprecedented change, and I want to be a part of documenting it.</b>
-> <p><i>Ron Fournier</i></p>
+> <b>I think it's naive to pray for world peace if we're not going to change the form in which we live.</b>
+> <p><i>Godfrey Reggio</i></p>
 
 <br>
