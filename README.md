@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>Chinese people themselves, they really want change.</b>
-> <p><i>Dalai Lama</i></p>
+> <b>In every man's heart there is a secret nerve that answers to the vibrations of beauty.</b>
+> <p><i>Christopher Morley</i></p>
 
 <br>
