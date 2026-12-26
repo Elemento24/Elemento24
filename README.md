@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>In every man's heart there is a secret nerve that answers to the vibrations of beauty.</b>
-> <p><i>Christopher Morley</i></p>
+> <b>I feel by posing for Playboy I've discovered my own sexuality and beauty, and I feel more confident than ever.</b>
+> <p><i>Heather Kozar</i></p>
 
 <br>
