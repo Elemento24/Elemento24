@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>A man is born alone and dies alone and he experiences the good and bad consequences of his karma alone and he goes alone to hell or the Supreme abode.</b>
-> <p><i>Chanakya</i></p>
+> <b>Any form of art is a form of power it has impact, it can affect change - it can not only move us, it makes us move.</b>
+> <p><i>Ossie Davis</i></p>
 
 <br>
