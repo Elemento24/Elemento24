@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>The moment you cheat for the sake of beauty, you know you're an artist.</b>
-> <p><i>David Hockney</i></p>
+> <b>Adele's amazing, I think the world of her and her music and I think Tinie Tempah is cool. To work with someone like Kanye West would be awesome.</b>
+> <p><i>Joe Jonas</i></p>
 
 <br>
