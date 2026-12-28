@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>Beauty is often worse than wine intoxicating both the holder and beholder.</b>
-> <p><i>John Zimmerman</i></p>
+> <b>I don't know how many thoughts we have a second, but it's quite an amazing number, and just to pin down the appropriate sequence of those, all you really need is a pencil and a piece of paper.</b>
+> <p><i>Robert Wyatt</i></p>
 
 <br>
