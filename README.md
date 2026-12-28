@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>No man fails who does his best.</b>
-> <p><i>Orison Swett Marden</i></p>
+> <b>I've never worried about age.</b>
+> <p><i>Jeanne Moreau</i></p>
 
 <br>
