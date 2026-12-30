@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>If you are going to break a Law of Art, make the crime interesting.</b>
-> <p><i>Mason Cooley</i></p>
+> <b>I delight in my family obligations, but they leave little time for breaks let alone quick trips across the country.</b>
+> <p><i>Carre Otis</i></p>
 
 <br>
