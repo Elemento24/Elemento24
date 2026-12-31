@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>The essence of all beautiful art, all great art, is gratitude.</b>
-> <p><i>Friedrich Nietzsche</i></p>
+> <b>A special kind of beauty exists which is born in language, of language, and for language.</b>
+> <p><i>Gaston Bachelard</i></p>
 
 <br>
