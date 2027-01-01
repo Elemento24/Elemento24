@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>The beauty about the D-list is that people who are on it probably don't know they are.</b>
-> <p><i>Kathy Griffin</i></p>
+> <b>We are all of us failures, at least, the best of us are.</b>
+> <p><i>James M. Barrie</i></p>
 
 <br>
