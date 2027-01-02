@@ -50,7 +50,7 @@ Please help yourself with a quote before you go. Check back at the top of the ho
 <br>
 <br>
 
-> <b>I will never have a drink and get behind the wheel of a car. It's not illegal to drink and drive, but there becomes a certain point where it does become a crime.</b>
-> <p><i>Tracey Gold</i></p>
+> <b>Those who educate children well are more to be honored than they who produce them for these only gave them life, those the art of living well.</b>
+> <p><i>Aristotle</i></p>
 
 <br>
